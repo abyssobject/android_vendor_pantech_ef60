@@ -1,0 +1,15 @@
+// Stock CrucialTec swipe matcher of the IM-A900S (S0223237), see patch_engine.sh.
+cc_prebuilt_library_shared {
+    name: "libfpc1080_jni",
+    vendor: true,
+    compile_multilib: "32",
+    srcs: ["lib/libfpc1080_jni.so"],
+    shared_libs: [
+        "libcutils",
+        "libfpc1080bmp",
+    ],
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+}
