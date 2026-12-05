@@ -1,0 +1,26 @@
+# Proprietary files of the Pantech VEGA Secret UP (IM-A900S/K/L, ef60) used by this vendor tree.
+# Format: <file in this repository>|<sha1>. All of them are redistributed as found in the
+# sources named below (the fingerprint library is a modified copy, see its section).
+
+# Adreno 330 microcode (drm/msm) - sky-vega-dev-team/vendor_pantech lineage-21.0 (b6eeb30),
+# msm8974-common
+firmware/qcom/a330_pm4.fw|ae739ea812f9e4462d7bba8b9ead5782d4496618
+firmware/qcom/a330_pfp.fw|3e2fcee7276ded819cf2d95864fdd6788a484ee1
+
+# WCNSS WLAN NV and configuration - sky-vega-dev-team/device_pantech_msm8974-common
+# lineage-21.0 (98567d1), wifi/
+firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin|daf26c2306318a6f1d4494a1382c1bf6cb8be247
+firmware/wlan/prima/WCNSS_qcom_cfg.ini|8648b1fdc8f99c97dad600c88324fd9be4ad6c47
+
+# Venus video codec firmware (split image) - ef60 stock firmware, modem partition image/venus.*
+firmware/venus/venus.mdt|60be5035e8856bd214c0eb0c2affc5cdf725fa5a
+firmware/venus/venus.b00|0a3670e6e634b13a2671b1827e6b1c1968bf6e1a
+firmware/venus/venus.b01|a3023f8da3d9779139ddf614ace9df88c33b9c4a
+firmware/venus/venus.b02|19c9d4be33184ee7ddf7f38ec70b8198eda0dc9c
+firmware/venus/venus.b03|13447747b9917c4e711dffdbd3b17d24468f9efe
+firmware/venus/venus.b04|c1756e0567d10a1173f481cd367ff4637b2dd77f
+
+# CrucialTec FPC1080 matcher - IM-A900S stock firmware S0223237, system/lib/libfpc1080_jni.so
+# (sha256 94b4f27030526e67c16c3ffd4ebc5cc3384efda12da5c4d087c633db919cbab3), with three
+# DT_NEEDED entries edited by fingerprint/patch_engine.sh (reproduces this file from the stock one)
+fingerprint/lib/libfpc1080_jni.so|a6fa5d2a73e2b14fa227bae2b2e2ccdccc0aafab
